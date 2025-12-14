@@ -1,0 +1,125 @@
+<!-- =======================
+     index.html
+     ======================= -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 3 - HTML5 Semántico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Primera Página Web con HTML5</h1>
+        <p><strong>Asignatura:</strong> Desarrollo Web | <em>Semana 3</em></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#contenido">Contenido</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main id="inicio">
+        <section>
+            <h2>Introducción</h2>
+            <article>
+                <h3>¿Qué es HTML5?</h3>
+                <p>
+                    HTML5 es el lenguaje estándar para crear páginas web modernas.
+                    Permite una mejor <strong>estructura semántica</strong> y una
+                    experiencia de usuario más <em>accesible</em>.
+                </p>
+            </article>
+        </section>
+
+        <section id="contenido">
+            <h2>Contenido Multimedia</h2>
+
+            <article>
+                <h3>Playa</h3>
+                <img src="assets\img\Imagen.jpeg" alt="Playa" width="300">
+            </article>
+
+            <article>
+                <h3>Mar</h3>
+                <video controls width="320">
+                    <source src="assets\video\Video.mp4" type="video/mp4">
+                    Tu navegador no soporta la etiqueta video.
+                </video>
+            </article>
+        </section>
+
+        <section>
+            <h2>Listas</h2>
+            <h3>Lista ordenada</h3>
+            <ol>
+                <li>Instalar Visual Studio Code</li>
+                <li>Crear estructura del proyecto</li>
+                <li>Publicar en GitHub Pages</li>
+            </ol>
+
+            <h3>Lista desordenada</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>GitHub</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Tabla</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tecnología</th>
+                        <th>Uso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Estructura</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Estilos</td>
+                    </tr>
+                    <tr>
+                        <td>GitHub</td>
+                        <td>Publicación</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form>
+                <label>Nombre:</label><br>
+                <input type="text" name="nombre" required><br><br>
+
+                <label>Correo electrónico:</label><br>
+                <input type="email" name="correo" required><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Enlace Externo</h2>
+            <a href="https://github.com/israFlp/DESARROLLO-DE-APLICACIONES-WEB-C-.git" target="_blank">Visitar GitHub</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 - Proyecto Semana 3 | HTML5 y CSS</p>
+    </footer>
+
+</body>
+</html>
+
