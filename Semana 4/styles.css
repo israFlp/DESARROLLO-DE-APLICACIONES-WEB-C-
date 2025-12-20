@@ -1,0 +1,44 @@
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    padding: 80px 20px;
+}
+
+/* BOTÓN PERSONALIZADO */
+.btn-primary {
+    background-color: #ff5733;
+    border: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #c70039;
+    transform: scale(1.05);
+}
+
+/* TARJETAS */
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* FOOTER */
+.footer a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* MEDIA QUERY */
+@media (max-width: 576px) {
+    body {
+        background-color: #f8f9fa;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}
