@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista Dinámica de Productos</title>
+</head>
+<body>
+
+    <h1>Lista de Productos</h1>
+
+    <form id="formProducto">
+        <input type="text" id="nombre" placeholder="Nombre del producto" required>
+        <input type="number" id="precio" placeholder="Precio" required>
+        <input type="text" id="descripcion" placeholder="Descripción" required>
+        <button type="submit">Agregar Producto</button>
+    </form>
+
+    <ul id="listaProductos"></ul>
+
+    <!-- Plantilla -->
+    <template id="templateProducto">
+        <li>
+            <strong class="nombre"></strong><br>
+            <span class="precio"></span><br>
+            <span class="descripcion"></span><br>
+            <button class="eliminar">Eliminar</button>
+            <hr>
+        </li>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
